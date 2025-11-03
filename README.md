@@ -68,7 +68,7 @@ This project is for portfolio purposes. Feel free to use it as inspiration for y
 ## Author
 Built and maintained by **Srinidhi D**.
 - [Contact through the website](/#contact)
-- [GitHub: sam-verse](https://github.com/sam-verse)
+- [GitHub: srinidhi-prog](https://github.com/srinidhi-prog)
 
 ## How can I edit this code?
 
