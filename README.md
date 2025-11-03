@@ -1,12 +1,12 @@
 # Srinidhi D - Portfolio
 
-A modern, responsive portfolio website built and designed by Srinidhi D, ECE undergraduate, editorial head, and IEEE paper author.
+A modern, responsive portfolio website built and designed by Srinidhi D, an ECE undergraduate, IEEE paper author, Content Writer & Innovator.
 
 ## Features
 - Modern glass morphism UI with beautiful gradients and smooth animations
 - Mobile-friendly, floating navbar for seamless navigation
-- Interactive sections: About, Skills, Projects, Career Path, Education, and Contact
-- Built with React, TypeScript, Tailwind CSS, and Framer Motion
+- Interactive sections: About, Skills, Projects, Career Path, Education and Contact
+- Built with React, TypeScript, Tailwind CSS and Framer Motion
 
 ## Technologies Used
 - React 18 + TypeScript
@@ -72,11 +72,7 @@ Built and maintained by **Srinidhi D**.
 
 ## How can I edit this code?
 
-There are several ways of editing your application.
-
-**Use Lovable**
-
-Changes made via Lovable will be committed automatically to this repo.
+Here is a way to edit your application.
 
 **Use your preferred IDE**
 
